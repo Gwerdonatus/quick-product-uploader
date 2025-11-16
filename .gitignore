@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+
+# Django
+staticfiles/
+media/
+*.sqlite3
+
+# Virtual env
+venv/
+.env/
+.venv/
+
+# Chrome Extension
+dist/
+build/
+
+# Node
+node_modules/
+
+# VS Code
+.vscode/
+.env

@@ -1,0 +1,25 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"/></head>
+<body style="font-family: Arial; padding:12px; max-width:600px;">
+  <h3>Settings</h3>
+
+  <label>Backend URL</label><br/>
+  <input id="backendUrl" style="width:100%" placeholder="http://localhost:8000" /><br/><br/>
+
+  <label>API Token</label><br/>
+  <input id="apiToken" style="width:100%" placeholder="Token from Django (create via admin or /api-token-auth/)" /><br/><br/>
+
+  <label>Enable AI Auto-Rewrite</label><br/>
+  <input type="checkbox" id="enableAI" /> Enable AI suggestions<br/><br/>
+
+  <button id="saveBtn">Save</button>
+  <p id="msg"></p>
+
+  <p style="font-size:13px;color:#666;">
+    Make sure backend is running and you have a token. Create token via Admin > Tokens or POST /api-token-auth/
+  </p>
+
+  <script src="options.js"></script>
+</body>
+</html>

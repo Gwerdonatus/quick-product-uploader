@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Quick Product Uploader",
+  "version": "2.0",
+  "description": "Capture product details from any page, enhance with AI, and upload to your store.",
+  "permissions": ["activeTab", "storage", "scripting", "tabs"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "options_page": "options.html",
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["contentScript.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

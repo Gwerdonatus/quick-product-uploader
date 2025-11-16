@@ -1,0 +1,64 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Quick Product Uploader</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="container fade-in">
+
+    <header class="header">
+      <img src="icon128.png" class="logo" />
+      <div>
+        <h2>Quick Product Uploader</h2>
+        <span id="status" class="status">Detecting product…</span>
+      </div>
+    </header>
+
+    <div class="field">
+      <label>Title</label>
+      <input id="title" type="text" placeholder="Product title..." />
+    </div>
+
+    <div class="field">
+      <label>Price</label>
+      <input id="price" type="text" placeholder="₦ 0.00" />
+    </div>
+
+    <div class="field">
+      <label>Image URL</label>
+      <input id="image" type="text" placeholder="https://example.com/image.jpg" />
+    </div>
+
+    <div class="field">
+      <label>Description</label>
+      <textarea id="description" rows="4" placeholder="Product description..."></textarea>
+    </div>
+
+    <div class="field">
+      <label>Target Store</label>
+      <select id="storeSelect">
+        <option value="">Loading stores…</option>
+      </select>
+    </div>
+
+    <div class="checkbox-field">
+      <input type="checkbox" id="aiRewrite" />
+      <label for="aiRewrite">Auto AI rewrite (requires server key)</label>
+    </div>
+
+    <div class="actions">
+      <button id="uploadBtn" class="primary">Upload</button>
+      <button id="pushBtn" class="secondary">Push to Store</button>
+      <button id="openOptions" class="secondary">Settings</button>
+    </div>
+
+    <div id="result" class="result"></div>
+
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

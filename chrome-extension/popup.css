@@ -1,0 +1,133 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: #f6f7fb;
+  font-family: "Inter", Arial, sans-serif;
+  width: 380px;
+}
+
+/* Smooth fade animation */
+.fade-in {
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.container {
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* Header */
+.header {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.logo {
+  width: 40px;
+  height: 40px;
+}
+
+h2 {
+  margin: 0 0 2px 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.status {
+  font-size: 12px;
+  color: #666;
+}
+
+/* Field styling */
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+label {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+input, textarea, select {
+  padding: 8px;
+  font-size: 14px;
+  border: 1px solid #dcdce0;
+  border-radius: 8px;
+  background: white;
+  transition: 0.2s;
+}
+
+input:focus, textarea:focus, select:focus {
+  border-color: #1a73e8;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(26,115,232,0.18);
+}
+
+/* Checkbox */
+.checkbox-field {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.checkbox-field label {
+  margin: 0;
+}
+
+/* Buttons */
+.actions {
+  display: flex;
+  gap: 10px;
+}
+
+button {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.primary {
+  background: #1a73e8;
+  color: white;
+}
+
+.primary:hover {
+  background: #0f5ed8;
+}
+
+.secondary {
+  background: #e8e9ec;
+  color: #333;
+}
+
+.secondary:hover {
+  background: #dcdde1;
+}
+
+/* Result box */
+.result {
+  margin-top: 6px;
+  padding: 10px;
+  background: #fff;
+  border-radius: 8px;
+  font-size: 13px;
+  min-height: 20px;
+  color: #222;
+  word-break: break-word;
+  box-shadow: 0px 2px 6px rgba(0,0,0,0.08);
+}
